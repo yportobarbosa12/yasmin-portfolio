@@ -21,7 +21,7 @@ window.PROJECTS = [
   cats: ["ooh"],
   tags: ["Billboard", "Poster", "Interactive bus stop"],
   img: "ktb-signal",
-  fit: "50% 55%",
+  fit: "12% 50%",
   reelFit: "50% 50%",
   acc: "#0F6CBD",
   blocks: [
