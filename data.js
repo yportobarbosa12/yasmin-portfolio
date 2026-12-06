@@ -443,6 +443,6 @@ window.CUT_AT = 19.7;
 
 /* Work order: the order the assignments were made in the semester */
 (function(){
-  var order = ["first-key", "knowing-house", "lost-blue", "dont-come-home", "whos-it-for", "go-deeper", "you-cant-see-it"];
+  var order = ["first-key", "knowing-house", "lost-blue", "dont-come-home", "go-deeper", "whos-it-for", "you-cant-see-it"];
   window.PROJECTS.sort(function(a, b){ return order.indexOf(a.id) - order.indexOf(b.id); });
 })();
