@@ -318,6 +318,8 @@ figcaption{font-size:14.5px;color:var(--mute);margin-top:8px;line-height:1.4}
 .tab[aria-selected="true"]{background:var(--ink);color:var(--bg)}
 .tabpanel>*{margin-top:clamp(20px,3vw,34px)}
 .tabpanel[hidden]{display:none}
+.tabpanel>.sh:not(:first-child){margin-top:clamp(80px,9vw,128px);padding-top:clamp(36px,4vw,56px);border-top:1px solid rgba(128,128,140,.35)}
+.tabpanel>.sh h3{font-size:clamp(30px,3.4vw,48px)}
 details.acc{border-top:1px solid var(--line)}
 details.acc:last-child{border-bottom:1px solid var(--line)}
 details.acc summary{cursor:pointer;list-style:none;padding:18px 0;font-size:clamp(20px,2.2vw,26px);font-weight:700;letter-spacing:-.02em;display:flex;justify-content:space-between;gap:16px}
@@ -431,7 +433,7 @@ details.acc p{font-family:var(--serif);font-size:20px;padding:0 0 20px;max-width
 @media (max-width:760px){.ph3{grid-template-columns:1fr}.ph3 img{max-height:520px}}
 </style>
 
-<script src="data.js?v=10"></script>
-<script src="app.js?v=10"></script>
+<script src="data.js?v=11"></script>
+<script src="app.js?v=11"></script>
 </body>
 </html>

@@ -175,20 +175,22 @@ window.PROJECTS = [
       ]},
       { label: "Social", blocks: [
         { t: "h", text: "The social film", sub: "The excuses students post online pile up on screen, and then the portraits show who those comments leave out." },
-    { t: "video", src: "media/nnph-you-cant-see-it.mp4", poster: "img/nnph-poster-frame.jpg", cap: "The social film, horizontal 16:9, for YouTube and campus screens." },
-    { t: "p", text: "Portrait posts show who is at risk, surrounded by the excuses students post online. The second row shows each portrait with that comment thread. A pinned carousel shows how to get the shot." },
+        { t: "video", src: "media/nnph-you-cant-see-it.mp4", poster: "img/nnph-poster-frame.jpg", cap: "The social film, horizontal 16:9, for YouTube and campus screens." },
+        { t: "h", text: "The portrait posts", sub: "Each post shows one person who is at risk, with a real condition and a place on campus you share with them." },
         { t: "grid", cols: 3, tall: true, imgs: [
           ["nnph-p1", "I have type 1 diabetes. I'm in your 8 a.m. class."],
           ["nnph-p2", "I'm 12 weeks pregnant. I'm your RA."],
           ["nnph-p3", "I have lupus. I sit next to you in Stats."]
         ]},
+        { t: "h", text: "The posts with the comments", sub: "The same portraits, surrounded by the excuses students post online." },
         { t: "grid", cols: 3, tall: true, imgs: [
           ["nnph-t1", "I'm on dialysis. I drive your campus shuttle."],
           ["nnph-t2", "I have COPD. I serve your lunch at the dining hall."],
           ["nnph-t3", "I just finished chemo. I'm your lab partner."]
         ]},
+        { t: "h", text: "The Instagram profile", sub: "How the grid looks on the NNPH account." },
         { t: "fig", img: "nnph-profile", cap: "The profile grid on Instagram.", wide: true },
-        { t: "h", text: "Pinned carousel", sub: "How to get your flu shot in 4 easy steps." },
+        { t: "h", text: "The pinned carousel", sub: "How to get your flu shot in 4 easy steps. It stays at the top of the profile." },
         { t: "stepper", items: [
           { img: "nnph-c1", title: "How to get your flu shot in 4 easy steps", text: "A quick guide for UNR students. Save it, share it, send it to your roommate." },
           { img: "nnph-c2", title: "Tap the link in our bio", text: "It opens NNPH's flu page, with every place near campus where you can get your shot." },
