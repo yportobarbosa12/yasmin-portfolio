@@ -344,6 +344,18 @@ details.acc p{font-family:var(--serif);font-size:20px;padding:0 0 20px;max-width
 .stack{position:relative;height:340px;display:flex;flex-direction:column-reverse;overflow:hidden;border-left:3px solid rgba(255,255,255,.35);padding-left:14px;gap:0;justify-self:center;width:min(240px,100%)}
 .stack svg{flex:none;width:100%;opacity:.95}
 .stack .mark{position:absolute;left:0;right:0;font-size:12px;border-top:1px dashed rgba(255,255,255,.5);padding-left:18px;color:rgba(255,255,255,.8)}
+/* image, caption and Prev/Next visible together */
+.stepper:not(.phone) .st-stage img{max-height:max(240px,calc(100vh - 400px))}
+@media (min-width:1000px){
+.stepper:not(.phone){grid-template-columns:minmax(0,2fr) minmax(300px,1fr);column-gap:clamp(24px,3vw,48px)}
+.stepper:not(.phone) .st-stage img{max-height:calc(100vh - 150px)}
+.stepper:not(.phone) .st-side{grid-template-columns:1fr;gap:12px}
+.stepper:not(.phone) .st-ctl{grid-column:1;grid-row:auto;align-self:start;flex-wrap:wrap;margin-top:10px}
+.stepper:not(.phone) .st-title{font-size:clamp(30px,3.2vw,52px)}
+.stepper:not(.phone) .st-text{font-size:clamp(19px,1.6vw,23px);line-height:1.45}
+.stepper:not(.phone) .st-sub{font-size:clamp(17px,1.4vw,21px)}
+.stepper:not(.phone) .st-ctl .ibtn{padding:14px 28px;font-size:19px}
+}
 @media (max-width:760px){.stepper,.stepper.phone,.demo{grid-template-columns:1fr}.stepper:not(.phone) .st-side{grid-template-columns:1fr}.stepper:not(.phone) .st-ctl{grid-column:1;grid-row:auto}.st-ctl .ibtn{padding:14px 22px;font-size:18px}}
 .player{display:grid;gap:20px;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);align-items:start}
 .pl-box{background:#16130A;color:#FFF3D1;border-radius:20px;padding:clamp(18px,3vw,32px)}
@@ -419,7 +431,7 @@ details.acc p{font-family:var(--serif);font-size:20px;padding:0 0 20px;max-width
 @media (max-width:760px){.ph3{grid-template-columns:1fr}.ph3 img{max-height:520px}}
 </style>
 
-<script src="data.js?v=8"></script>
-<script src="app.js?v=8"></script>
+<script src="data.js?v=9"></script>
+<script src="app.js?v=9"></script>
 </body>
 </html>
