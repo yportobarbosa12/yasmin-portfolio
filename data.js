@@ -112,7 +112,7 @@ window.PROJECTS = [
   blocks: [
     { t: "lead", text: "Taking care of your health is your call now. Make it one that protects the people you love." },
     { t: "facts", items: [
-      ["The audience", "UNR students, undergrad and grad, busy with classes, work, teaching or raising kids, so the flu shot keeps getting pushed back."],
+      ["The audience", "UNR undergrad students, grad students and faculty, busy with classes, work, teaching or raising kids, so the flu shot keeps getting pushed back."],
       ["Why this idea", "The students and faculty in the video give the same excuses our audience gives, so viewers relate. Thanksgiving is coming and they're going home to their families. The video makes them think: I could bring the flu home to someone I love. The shot stops being about them."],
       ["How", "Instagram Reels, TikTok, campus screens and student health pages. Honest and warm. Captions on every line, the NNPH logo, no scare tactics. Success is visits to NNPH.org and more flu shots on campus in October and November."]
     ]},
