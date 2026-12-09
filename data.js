@@ -113,7 +113,7 @@ window.PROJECTS = [
     { t: "lead", text: "Taking care of your health is your call now. Make it one that protects the people you love." },
     { t: "facts", items: [
       ["The audience", "UNR students, undergrad and grad, busy with classes, work, teaching or raising kids, so the flu shot keeps getting pushed back."],
-      ["Why this idea", "The students in the video give the same excuses our audience gives, so viewers relate. Thanksgiving is coming and they're going home to their families. The video makes them think: I could bring the flu home to someone I love. The shot stops being about them."],
+      ["Why this idea", "The students and faculty in the video give the same excuses our audience gives, so viewers relate. Thanksgiving is coming and they're going home to their families. The video makes them think: I could bring the flu home to someone I love. The shot stops being about them."],
       ["How", "Instagram Reels, TikTok, campus screens and student health pages. Honest and warm. Captions on every line, the NNPH logo, no scare tactics. Success is visits to NNPH.org and more flu shots on campus in October and November."]
     ]},
     { t: "stats", items: [
@@ -170,8 +170,8 @@ window.PROJECTS = [
     { t: "h", text: "How the pieces work together", sub: "Each piece leads to the next. The video and posters get attention, social and the QR codes show where to get the shot, and the pins send students back to social." },
     { t: "tabs", tabs: [
       { label: "Video", blocks: [
-        { t: "video", src: "media/nnph-whos-it-for-psa.mp4", poster: "img/psa-poster.jpg", cap: "Who's It For? The PSA for the campaign. Students are asked about the flu shot, and then who they would get it for." },
-        { t: "p", text: "This is the film I produced for the main campaign. It starts with the excuses students really give, then a child's voice asks who the shot would be for. The answers are the people they love, and the film ends on where to get a flu shot." }
+        { t: "video", src: "media/nnph-whos-it-for-psa.mp4", poster: "img/psa-poster.jpg", cap: "Who's It For? The PSA for the campaign. Students and faculty are asked about the flu shot, and then who they would get it for." },
+        { t: "p", text: "This is the film I produced for the main campaign. It starts with the excuses students and faculty really give, then a child's voice asks who the shot would be for. The answers are the people they love, and the film ends on where to get a flu shot." }
       ]},
       { label: "Social", blocks: [
         { t: "h", text: "The social film", sub: "The excuses students post online pile up on screen, and then the portraits show who those comments leave out." },
